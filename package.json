@@ -1,0 +1,26 @@
+{
+  "name": "gitpracticenodenpm",
+  "version": "1.0.0",
+  "description": "\"# DeployingNPMGit\" \r \"# DeployingNPMGit\"",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarmad-Zia/DeployingNPMGit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sarmad-Zia/DeployingNPMGit/issues"
+  },
+  "homepage": "https://github.com/Sarmad-Zia/DeployingNPMGit#readme",
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
